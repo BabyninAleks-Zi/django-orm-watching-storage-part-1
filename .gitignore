@@ -1,0 +1,7 @@
+# Информация о базе данных
+.env
+.replit
+poetry.lock
+pyproject.toml
+/env
+__pycache__
